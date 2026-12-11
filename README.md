@@ -10,9 +10,9 @@
 
 # 🧩 My Tool
 
-**[▶ Try it live](https://jarridxjackson.github.io/my-tool/)** · works on its own · plugs into STOIT
+**[▶ Try it live](https://stoit-hq.github.io/my-tool/)** · works on its own · plugs into STOIT
 
-![CI](https://github.com/jarridxjackson/my-tool/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/stoit-hq/my-tool/actions/workflows/ci.yml/badge.svg)
 
 <!-- Add a screenshot or a short GIF here: it's the first thing people look at. -->
 
@@ -45,7 +45,7 @@ About **1 hours** a month. TODO: how you worked the savings out.
 
 ## Use it with STOIT
 
-This is a [STOIT tool](https://github.com/jarridxjackson/stoit-sdk). Use it on its own, or let STOIT open it for the right task. When a task on your STOIT Track matches (see `helpsWith` in [`stoit.json`](stoit.json)), STOIT suggests it and opens it with the task, its steps and the calendar event it leads up to. When you're done, the result goes back to STOIT and the task is completed.
+This is a [STOIT tool](https://github.com/stoit-hq/stoit-sdk). Use it on its own, or let STOIT open it for the right task. When a task on your STOIT Track matches (see `helpsWith` in [`stoit.json`](stoit.json)), STOIT suggests it and opens it with the task, its steps and the calendar event it leads up to. When you're done, the result goes back to STOIT and the task is completed.
 
 ## Privacy
 

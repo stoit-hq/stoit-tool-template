@@ -1,14 +1,14 @@
 {
-  "$schema": "https://raw.githubusercontent.com/jarridxjackson/stoit-sdk/main/schema/stoit.schema.json",
+  "$schema": "https://raw.githubusercontent.com/stoit-hq/stoit-sdk/main/schema/stoit.schema.json",
   "stoit": "1",
   "id": "my-tool",
   "name": "My Tool",
   "icon": "🧩",
   "tagline": "TODO: the painful problem this solves, in one line.",
-  "url": "https://jarridxjackson.github.io/my-tool/",
-  "repo": "https://github.com/jarridxjackson/my-tool",
+  "url": "https://stoit-hq.github.io/my-tool/",
+  "repo": "https://github.com/stoit-hq/my-tool",
   "version": "0.1.0",
-  "author": "jarridxjackson",
+  "author": "stoit-hq",
   "pitch": {
     "villain": { "name": "TODO: Name the Villain", "emoji": "👾", "scene": "TODO: set the scene. What does the problem feel like, in a sentence or two?" },
     "whys": [
